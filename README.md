@@ -260,7 +260,9 @@ Retail-Sales-Analysis/
 
 │
 
-├── Retail\_Sales\_Analysis.ipynb
+├── Python Notebook/
+     └── Retail_Sales_Analysis.ipynb
+│ 
 
 │
 
@@ -284,7 +286,7 @@ Retail-Sales-Analysis/
 
 &#x20;  ```bash
 
-&#x20;  git clone YOUR\_REPOSITORY\_URL
+&#x20;  git clone https://github.com/dhanush-poojary/Retail-Sales-Profitability-Analysis.git
 
 &#x20;  ```
 
@@ -296,7 +298,7 @@ Retail-Sales-Analysis/
 
 &#x20;  ```bash
 
-&#x20;  cd Retail-Sales-Analysis
+&#x20;  cd Retail-Sales-Profitability-Analysis
 
 &#x20;  ```
 
@@ -326,7 +328,7 @@ Retail-Sales-Analysis/
 
 
 
-5\. Open `Retail\_Sales\_Analysis.ipynb` and run the cells.
+5\. Open `python notebook\Retail_Sales_Analysis.ipynb` and run the cells.
 
 
 
